@@ -1,0 +1,58 @@
+Bilangan_prima
+START
+n : integer
+prima : boolean
+    INPUT n
+
+    IF n <= 1 THEN
+        OUTPUT "Bukan Bilangan Prima"
+    ELSE
+        prima ← TRUE
+        i ← 2
+
+        WHILE i <= n - 1 DO
+            IF n MOD i = 0 THEN
+                prima ← FALSE
+            ENDIF
+            i ← i + 1
+        ENDWHILE
+
+        IF prima = TRUE THEN
+            OUTPUT "Bilangan Prima"
+        ELSE
+            OUTPUT "Bukan Bilangan Prima"
+        ENDIF
+    ENDIF
+
+END 
+
+
+
+Menentukan_akar_persamaan_kuadrat
+
+START
+    INPUT A, B, C
+    HITUNG D = B*B - 4*A*C
+
+    IF D > 0 THEN
+        OUTPUT "Akar real dan berlainan"
+    ELSE IF D = 0 THEN
+        OUTPUT "Akar real dan kembar"
+    ELSE
+        OUTPUT "Akar imajiner/tidak real"
+    ENDIF
+END
+
+
+
+faktorial
+START
+    INPUT n
+    SET hasil = 1
+
+    FOR i = 1 TO n
+        hasil = hasil * i
+    END FOR
+
+    OUTPUT hasil
+END
